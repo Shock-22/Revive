@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment Variables
+.env
+.env.local
+.env.production
+
+# Sensitive Configuration
+config/config.py
+config/twitter_cookies.json
+
+# Logs
+logs/
+*.log
+
+# Data Files
+data/
+*.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Chrome Driver
+chromedriver.exe
+**/Driver/
+
+# Temporary Files
+temp/
+tmp/
+*.tmp
